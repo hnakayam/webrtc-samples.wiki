@@ -11,8 +11,6 @@ https://webrtc.github.io/samples/
 
 唯一、adapter.jsに関しては現在インターネットからダウンロードするコードになっていますが、あらかじめその時点でのadapter.jsをダウンロードしておき.htmlの参照パスをローカルにしておけば (自動更新はされないけど)運用可能と思います。
 
-***
-
 ## 準備
 
 install node.js then add node static using npm.
